@@ -36,9 +36,14 @@
   a.cta span.arw{font-size:18px;}
   .url{margin-top:16px;color:#7A8090;font-size:13.5px;word-break:break-all;}
   ul{margin-top:30px;display:grid;gap:10px;list-style:none;}
-  li{display:flex;gap:10px;color:#B9BFCC;font-size:14px;}
+  li{color:#B9BFCC;font-size:14px;padding-left:14px;position:relative;}
+  li::before{content:'';position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:rgba(212,255,63,.75);}
+  li b{margin-right:4px;}
   li b{color:#F7F8FA;font-weight:700;}
   footer{margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.09);color:#7A8090;font-size:12.5px;}
+  @font-face{font-family:'Pretendard';src:url('/kkultool/fonts/Pretendard-Regular.ttf') format('truetype');font-weight:400;font-display:swap;}
+  @font-face{font-family:'Pretendard';src:url('/kkultool/fonts/Pretendard-SemiBold.ttf') format('truetype');font-weight:600;font-display:swap;}
+  @font-face{font-family:'Pretendard';src:url('/kkultool/fonts/Pretendard-Bold.ttf') format('truetype');font-weight:700 900;font-display:swap;}
 </style>
 </head>
 <body>
